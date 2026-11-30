@@ -1,0 +1,24 @@
+{
+  "cadence": "docs-sync",
+  "cc_version": "unknown",
+  "ended": "2026-11-30T03:25:20Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "docs-sync run failed on autofillapp"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why docs-sync produced no verdict on autofillapp.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "autofillapp",
+  "run_id": "01M8N7RMED5EE7M642VVSZ1AN0",
+  "schema_version": 1,
+  "started": "2026-11-30T03:25:19Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
