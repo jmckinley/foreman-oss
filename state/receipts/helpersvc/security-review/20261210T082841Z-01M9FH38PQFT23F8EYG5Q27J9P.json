@@ -1,0 +1,24 @@
+{
+  "cadence": "security-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-10T08:28:41Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "security-review run failed on helpersvc"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why security-review produced no verdict on helpersvc.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "helpersvc",
+  "run_id": "01M9FH38PQFT23F8EYG5Q27J9P",
+  "schema_version": 1,
+  "started": "2026-12-10T08:28:38Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
