@@ -1,0 +1,24 @@
+{
+  "cadence": "docs-sync",
+  "cc_version": "unknown",
+  "ended": "2026-12-14T03:29:16Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "docs-sync run failed on filingsvc"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why docs-sync produced no verdict on filingsvc.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "filingsvc",
+  "run_id": "01M9S9HWQ4TPDNZWB444X1FX6B",
+  "schema_version": 1,
+  "started": "2026-12-14T03:29:12Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}

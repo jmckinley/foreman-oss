@@ -1,0 +1,24 @@
+{
+  "cadence": "docs-sync",
+  "cc_version": "unknown",
+  "ended": "2026-12-14T03:29:14Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "docs-sync run failed on inventoryapp"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why docs-sync produced no verdict on inventoryapp.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "inventoryapp",
+  "run_id": "01M9S9HTX81H00PD1T9WQXR7Q8",
+  "schema_version": 1,
+  "started": "2026-12-14T03:29:12Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
