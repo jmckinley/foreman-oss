@@ -1,0 +1,24 @@
+{
+  "cadence": "quality-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-15T05:25:24Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "quality-review run failed on dartboard"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why quality-review produced no verdict on dartboard.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "dartboard",
+  "run_id": "01M9W2K8RBFXMAM5QT3MFX0GDZ",
+  "schema_version": 1,
+  "started": "2026-12-15T05:25:22Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
