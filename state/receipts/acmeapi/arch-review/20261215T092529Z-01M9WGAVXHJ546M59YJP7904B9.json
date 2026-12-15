@@ -1,0 +1,24 @@
+{
+  "cadence": "arch-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-15T09:25:29Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "arch-review run failed on acmeapi"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why arch-review produced no verdict on acmeapi.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "acmeapi",
+  "run_id": "01M9WGAVXHJ546M59YJP7904B9",
+  "schema_version": 1,
+  "started": "2026-12-15T09:25:29Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
