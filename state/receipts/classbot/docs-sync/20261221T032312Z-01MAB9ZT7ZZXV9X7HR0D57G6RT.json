@@ -1,0 +1,24 @@
+{
+  "cadence": "docs-sync",
+  "cc_version": "unknown",
+  "ended": "2026-12-21T03:23:12Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "docs-sync run failed on classbot"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why docs-sync produced no verdict on classbot.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "classbot",
+  "run_id": "01MAB9ZT7ZZXV9X7HR0D57G6RT",
+  "schema_version": 1,
+  "started": "2026-12-21T03:23:09Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
