@@ -1,0 +1,24 @@
+{
+  "cadence": "quality-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-22T06:26:55Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "quality-review run failed on devcompanion"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why quality-review produced no verdict on devcompanion.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "devcompanion",
+  "run_id": "01MAE6WXYPKNXKNHJ5YR3RC3JZ",
+  "schema_version": 1,
+  "started": "2026-12-22T06:26:54Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
