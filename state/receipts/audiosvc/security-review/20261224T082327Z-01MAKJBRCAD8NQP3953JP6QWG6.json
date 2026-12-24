@@ -1,0 +1,24 @@
+{
+  "cadence": "security-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-24T08:23:27Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "security-review run failed on audiosvc"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why security-review produced no verdict on audiosvc.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "audiosvc",
+  "run_id": "01MAKJBRCAD8NQP3953JP6QWG6",
+  "schema_version": 1,
+  "started": "2026-12-24T08:23:25Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}

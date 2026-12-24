@@ -1,0 +1,24 @@
+{
+  "cadence": "security-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-24T08:23:26Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "security-review run failed on classbot"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why security-review produced no verdict on classbot.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "classbot",
+  "run_id": "01MAKJBQPVCHCP2ZRBP9YRTB0Y",
+  "schema_version": 1,
+  "started": "2026-12-24T08:23:25Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
