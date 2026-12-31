@@ -1,0 +1,24 @@
+{
+  "cadence": "security-review",
+  "cc_version": "unknown",
+  "ended": "2026-12-31T08:22:31Z",
+  "escalations": [
+    {
+      "evidence": "run ended without a partial; no metrics were reported",
+      "severity": "red",
+      "summary": "security-review run failed on inventoryapp"
+    }
+  ],
+  "host": "cloud",
+  "lock": "unverified",
+  "metrics": {},
+  "next_action": "Investigate why security-review produced no verdict on inventoryapp.",
+  "notes": "run ended without a partial; no metrics were reported",
+  "project": "inventoryapp",
+  "run_id": "01MB5K32RHA373MT5JGMS0HH6K",
+  "schema_version": 1,
+  "started": "2026-12-31T08:22:30Z",
+  "status": "failed",
+  "tier": "cloud",
+  "verdict": "red"
+}
